@@ -1,0 +1,1 @@
+# Repro for wxt-dev/wxt#538

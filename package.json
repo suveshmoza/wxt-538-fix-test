@@ -1,0 +1,22 @@
+{
+  "name": "wxt_538_repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repro for https://github.com/wxt-dev/wxt/issues/538",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "@wxt-dev/module-vue": "https://pkg.pr.new/@wxt-dev/module-vue@2802",
+    "wxt": "https://pkg.pr.new/wxt@2802",
+    "vue": "^3.5.29"
+  },
+  "devDependencies": {
+    "typescript": "^6",
+    "vite": "^8.1.5",
+    "web-ext": "^10.8.0"
+  }
+}
